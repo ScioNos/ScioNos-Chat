@@ -4,10 +4,6 @@
 
 ## 1.0.0 · Version stable / Stable release
 
-> **macOS** · L’application a une signature ad hoc. Si Gatekeeper bloque son ouverture, arrêtez-vous et conservez les protections de macOS.
->
-> **macOS** · The app is ad hoc signed. If Gatekeeper blocks it, stop and keep macOS security protections enabled.
-
 | Plateforme / Platform | Téléchargement / Download | Prérequis / Requirements |
 |---|---|---|
 | Windows x64 | [Installateur / Installer · EXE](https://github.com/ScioNos/ScioNos-Chat/releases/download/v1.0.0/ScioNos-1.0.0-Windows-x64-setup.exe) | Microsoft Edge WebView2 |
@@ -19,8 +15,6 @@
 ## Français
 
 Discutez avec un modèle d’IA depuis votre ordinateur. Retrouvez vos conversations, explorez plusieurs réponses à partir du même message et posez des questions sur vos PDF.
-
-L’installateur Windows est sans signature d’éditeur. Vérifiez le SHA-256 avant l’ouverture. En cas d’alerte, arrêtez-vous.
 
 ### Premiers pas
 
@@ -38,6 +32,17 @@ La recherche web et les outils peuvent transmettre des données à d’autres se
 
 La recherche automatique consulte GitHub au démarrage. Vous pouvez la désactiver sous **Paramètres → À propos / Mises à jour**. Le canal stable est sélectionné par défaut. Choisissez **Préversions et versions stables** pour suivre les versions alpha et bêta. L’installation reste manuelle.
 
+<details>
+<summary>Vérification des téléchargements</summary>
+
+Les empreintes SHA-256 des trois fichiers figurent dans [`SHA256SUMS.txt`](https://github.com/ScioNos/ScioNos-Chat/releases/download/v1.0.0/SHA256SUMS.txt). Nous avons vérifié que les trois fichiers téléchargés depuis GitHub correspondent aux originaux.
+
+**Sur Mac**, cette version utilise une signature ad hoc. Si macOS indique qu’il ne peut pas vérifier l’identité du développeur, ce message ne signifie pas à lui seul qu’un logiciel malveillant a été détecté. [Comprendre les messages de macOS](https://support.apple.com/fr-fr/102445)
+
+**Windows** · L’installateur ne porte pas de signature d’éditeur.
+
+</details>
+
 [Licence PolyForm Perimeter 1.0.1](./LICENSE) · [Composants tiers](./NOTICES.md)
 
 ---
@@ -45,8 +50,6 @@ La recherche automatique consulte GitHub au démarrage. Vous pouvez la désactiv
 ## English
 
 Chat with AI models from your desktop. Find past conversations, explore different replies from the same message and ask questions about your PDFs.
-
-The Windows installer has no publisher signature. Check the SHA-256 before opening a file. Stop if you receive a security warning.
 
 ### Getting started
 
@@ -63,5 +66,16 @@ Web search and tools may send data to other services. Check permissions for each
 ### Updates
 
 Automatic checks contact GitHub at startup. You can disable them in **Paramètres → À propos / Mises à jour**. The stable channel is selected by default. Select **Préversions et versions stables** to receive alpha and beta updates. Installation is manual.
+
+<details>
+<summary>Download verification</summary>
+
+You can find the SHA-256 checksums for all three files in [`SHA256SUMS.txt`](https://github.com/ScioNos/ScioNos-Chat/releases/download/v1.0.0/SHA256SUMS.txt). We verified that all three downloads from GitHub match the original files.
+
+**On Mac**, this version uses an ad hoc signature. If macOS says it can’t verify the developer’s identity, that message alone doesn’t mean it detected malware. [About macOS alerts](https://support.apple.com/en-us/102445)
+
+**Windows** · The installer has no publisher signature.
+
+</details>
 
 [PolyForm Perimeter License 1.0.1](./LICENSE) · [Third-party components](./NOTICES.md)
