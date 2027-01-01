@@ -1,8 +1,18 @@
-# ScioNos Chat · 1.0.0-alpha.14
+# ScioNos Chat · Journal des changements / Changelog
 
 [GitHub Releases](https://github.com/ScioNos/ScioNos-Chat/releases) · [README](./README.md)
 
-## Français
+## 1.0.0 · 1er janvier 2027 / 1 January 2027
+
+**Français** · Première version stable du bureau. Chaque conversation dispose de son propre menu et le bouton Archives donne accès aux fils archivés. La restauration accepte les sauvegardes de la version 1.0.0 et celles des versions alpha.6 à alpha.14.
+
+**English** · First stable desktop release. Each conversation has its own menu, and the Archives button opens archived conversations. You can restore backups from version 1.0.0 and versions alpha.6 through alpha.14.
+
+[Téléchargements et notes / Downloads and release notes](https://github.com/ScioNos/ScioNos-Chat/releases/tag/v1.0.0)
+
+## 1.0.0-alpha.14
+
+### Français
 
 **Première préversion publique du client de bureau**
 
@@ -14,7 +24,7 @@
 
 Cette version est expérimentale. Vérifiez les réponses importantes dans les documents d’origine et conservez une sauvegarde de votre profil avant de changer de version.
 
-## English
+### English
 
 **First public preview of the desktop app**
 
